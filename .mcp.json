@@ -1,0 +1,11 @@
+{
+	"mcpServers": {
+		"memory": {
+			"command": "bunx",
+			"args": ["@modelcontextprotocol/server-memory"],
+			"env": {
+				"MEMORY_FILE_PATH": "${PWD}/.claude/memory.json"
+			}
+		}
+	}
+}
