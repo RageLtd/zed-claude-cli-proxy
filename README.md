@@ -1,10 +1,10 @@
 # Claude Proxy
 
-An Ollama-compatible API proxy that translates Ollama API requests to Claude Code CLI calls.
+An LMStudio-compatible API proxy that translates LMStudio API requests to Claude Code CLI calls.
 
 ## Features
 
-- ✅ **Full Ollama API compatibility** - Drop-in replacement for Ollama server
+- ✅ **Full LMStudio API compatibility** - Drop-in replacement for Ollama server
 - ✅ **Chat completions** (`/api/chat`) - Multi-turn conversations
 - ✅ **Text generation** (`/api/generate`) - Single prompt completions
 - ✅ **Streaming responses** - Real-time streaming of responses
