@@ -1,21 +1,30 @@
 {
-	"permissions": {
-		"allow": [
-			"mcp__memory__search_nodes",
-			"mcp__GitMCP__match_common_libs_owner_repo_mapping",
-			"mcp__GitMCP__search_generic_documentation",
-			"mcp__GitMCP__fetch_generic_url_content",
-			"mcp__Context7__resolve-library-id",
-			"mcp__Context7__get-library-docs",
-			"mcp__memory__create_entities",
-			"mcp__memory__create_relations",
-			"mcp__memory__read_graph",
-			"mcp__memory__add_observations",
-			"WebFetch(domain:lmstudio.ai)",
-			"mcp__GitMCP__search_generic_code",
-			"WebSearch"
-		]
-	},
-	"enableAllProjectMcpServers": true,
-	"enabledMcpjsonServers": ["memory"]
+  "permissions": {
+    "allow": [
+      "mcp__memory__search_nodes",
+      "mcp__GitMCP__match_common_libs_owner_repo_mapping",
+      "mcp__GitMCP__search_generic_documentation",
+      "mcp__GitMCP__fetch_generic_url_content",
+      "mcp__Context7__resolve-library-id",
+      "mcp__Context7__get-library-docs",
+      "mcp__memory__create_entities",
+      "mcp__memory__create_relations",
+      "mcp__memory__read_graph",
+      "mcp__memory__add_observations",
+      "WebFetch(domain:lmstudio.ai)",
+      "mcp__GitMCP__search_generic_code",
+      "WebSearch",
+      "mcp__PluggedinMCP__match_common_libs_owner_repo_mapping",
+      "mcp__PluggedinMCP__fetch_generic_documentation",
+      "mcp__PluggedinMCP__search_generic_documentation",
+      "WebFetch(domain:agentclientprotocol.com)",
+      "mcp__PluggedinMCP__search_generic_code",
+      "WebFetch(domain:zed.dev)",
+      "WebFetch(domain:www.npmjs.com)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "memory"
+  ]
 }
